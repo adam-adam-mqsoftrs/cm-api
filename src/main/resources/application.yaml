@@ -1,0 +1,14 @@
+logging:
+  level:
+    org:
+      springframework:
+        security: DEBUG
+
+spring:
+  application:
+    name: cm
+  profiles:
+    active: ${CM_PROFILE:dev}
+
+server:
+  port: ${CM_PORT:9009}
